@@ -145,3 +145,9 @@ A：勾选「保留表格」可保留表格。当前版本默认不提取图片�
 - **正文过滤**：通过 docling 的版面标签（`TITLE/SECTION_HEADER/TEXT/LIST_ITEM/TABLE`）在导出阶段精确过滤，天然丢弃图片/公式/页眉页脚
 - **去参考文献**：正则匹配独立的参考文献标题行后截断文末
 - **GUI**：PySide6（Qt for Python），Windows 原生拖拽
+
+---
+
+## License
+
+本项目采用 [MIT License](LICENSE) 开源，可自由使用、修改和分发。
